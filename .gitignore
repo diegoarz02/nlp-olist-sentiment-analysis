@@ -1,0 +1,25 @@
+# Datos pesados (no se versionan)
+*.csv
+data/
+*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Modelos / caché de Hugging Face y NLTK
+.cache/
+nltk_data/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

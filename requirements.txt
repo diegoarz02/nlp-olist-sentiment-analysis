@@ -1,0 +1,27 @@
+# Análisis de datos
+polars
+pandas
+numpy
+
+# Visualización
+plotly
+matplotlib
+wordcloud
+
+# Machine Learning / estadística
+scikit-learn
+statsmodels
+mlxtend
+networkx
+
+# NLP
+nltk
+transformers
+torch
+
+# Inferencia causal
+dowhy
+
+# Entorno
+jupyterlab
+ipython
